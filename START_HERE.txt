@@ -1,0 +1,23 @@
+MUTUAL FUND ANALYTICS - DAY 1 ASSIGNMENT
+
+Folder guide:
+- data/raw       : 10 original CSV datasets
+- data/processed : output folder for cleaned data
+- notebooks     : notebook work
+- sql           : SQL files
+- dashboard     : dashboard work
+- reports       : data quality and validation reports
+- data_ingestion.py : loads and inspects all 10 datasets
+- live_nav_fetch.py : fetches live NAV data from MFAPI
+- requirements.txt  : Python libraries needed
+- README.md         : project instructions and notes
+
+To run on your computer:
+1. Open this folder in VS Code or a terminal.
+2. Install dependencies: pip install -r requirements.txt
+3. Run: python data_ingestion.py
+4. For live NAV, run: python live_nav_fetch.py (requires internet access).
+
+Note: Live API fetching must be run on a computer with internet access.
+A GitHub push has not been included in this ZIP; upload this folder to your
+GitHub repository separately if your instructor requires a repository link.
