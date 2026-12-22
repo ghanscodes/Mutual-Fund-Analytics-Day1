@@ -1,0 +1,4 @@
+Dataset,Rows,Columns,Duplicate Rows,Missing Values
+02_nav_history_cleaned.csv,46000,3,0,0
+07_scheme_performance_cleaned.csv,40,19,0,0
+08_investor_transactions_cleaned.csv,32778,13,0,0
